@@ -1,5 +1,8 @@
 # Python AI/ML Zero-to-Production Cheat Sheet
 
+> **This is fully vibe coded, I was trying out some more advanced AI stuff**\
+> Archived for not being particularly useful. Please pretend this never existed :)
+
 A dense, end-to-end reference for building **AI/ML systems with Python** — from fundamentals to production deployment.
 
 This repository contains the complete Markdown source for a multi-page cheat sheet designed for:
